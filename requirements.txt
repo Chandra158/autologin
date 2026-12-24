@@ -5,7 +5,7 @@ Flask-Admin>=1.4.2
 Flask-SQLAlchemy>=2.1
 Flask-WTF>=0.12
 WTForms>=2.1
-scrapy==1.1.0
+scrapy==2.17.0
 numpy==1.11.0
 scikit-learn==0.17.1
 scipy==0.17.0
@@ -14,3 +14,4 @@ scrapy-splash==0.7
 crochet==1.5.0
 requests==2.10.0
 # git+https://github.com/TeamHG-Memex/decaptcha.git@cf1be63a8aaa76ef26d3b53bc255382b557b92f6
+twisted>=26.10.0rc1 # not directly required, pinned by Snyk to avoid a vulnerability
